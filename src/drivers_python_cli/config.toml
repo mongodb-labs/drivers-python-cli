@@ -271,6 +271,7 @@ repos = [
     "git@github.com:mongodb/strands-mongodb.git",
     "git@github.com:mongodb-developer/ms-agent-framework-mongodb.git",
     "git@github.com:mongodb-developer/claude-agent-sdk-mongodb-session-store.git",
+    "git@github.com:openai/openai-agents-python.git",
 ]
 # No Python package: the repo holds GitHub Actions, docs, and scripts.
 skip_install = ["abx-release-tools"]
